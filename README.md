@@ -60,3 +60,4 @@ Optional: set `SANAD_API_KEY` to require an `X-API-Key` header on
 - Numeric dates are read day-first (UAE convention) and flagged when swappable.
 - Parent-message drafts mix extracted Arabic items into the English draft.
 - Not a translation, OCR, or messaging product; text in, structure out.
+MCPize deployment: Sanad Notice Extractor (slug sanad-notice), free tier + School US$19/month.
